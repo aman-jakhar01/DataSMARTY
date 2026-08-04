@@ -124,7 +124,7 @@ streamlit run app.py
 The landing page of DataSMARTY that introduces the platform and its capabilities.
 
 <p align="center">
-  <img src="assets/home.png" alt="Home Page" width="900">
+  <img src="assets/screenshots/home.png" alt="Home Page" width="900">
 </p>
 
 ---
@@ -134,7 +134,7 @@ The landing page of DataSMARTY that introduces the platform and its capabilities
 Upload a dataset, select the target column, configure the workflow, and train multiple machine learning models.
 
 <p align="center">
-  <img src="assets/automl.png" alt="AutoML Dashboard" width="900">
+  <img src="assets/screenshots/automl.png" alt="AutoML Dashboard" width="900">
 </p>
 
 ---
@@ -144,7 +144,7 @@ Upload a dataset, select the target column, configure the workflow, and train mu
 Compare the performance of all trained models and automatically identify the best-performing model.
 
 <p align="center">
-  <img src="assets/leaderboard.png" alt="Model Leaderboard" width="900">
+  <img src="assets/screenshots/leaderboard.png" alt="Model Leaderboard" width="900">
 </p>
 
 ---
@@ -154,7 +154,7 @@ Compare the performance of all trained models and automatically identify the bes
 Visualizations such as the Confusion Matrix, ROC Curve, Residual Plot, or Actual vs Predicted help evaluate model performance.
 
 <p align="center">
-  <img src="assets/evaluation.png" alt="Model Evaluation" width="900">
+  <img src="assets/screenshots/evaluation.png" alt="Model Evaluation" width="900">
 </p>
 
 ---
@@ -164,7 +164,7 @@ Visualizations such as the Confusion Matrix, ROC Curve, Residual Plot, or Actual
 Understand which features contribute the most to the model's predictions.
 
 <p align="center">
-  <img src="assets/feature_importance.png" alt="Feature Importance" width="900">
+  <img src="assets/screenshots/feature_importance.png" alt="Feature Importance" width="900">
 </p>
 
 ---
