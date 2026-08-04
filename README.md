@@ -1,180 +1,149 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%">
+
+<img src="assets/banner.png" width="100%">{=html}
+
 </p>
 
-<h1 align="center">🤖 DataSMARTY</h1>
+<h1 align="center">
+
+🤖 DataSMARTY
+
+</h1>
 
 <p align="center">
-An Intelligent AutoML Platform built with Python, Streamlit and Scikit-learn.
+
+<b>{=html}Intelligent AutoML Platform built with Python, Streamlit andScikit-learn</b>{=html}
+
 </p>
 
-
-> **Intelligent AutoML Platform built with Python, Streamlit and
-> Scikit-learn**
-
-DataSMARTY automates the end-to-end machine learning workflow. Upload a
-CSV dataset, choose the target column, and let the application
-preprocess data, train multiple models, compare performance, and
-generate predictions without writing ML code.
-
-------------------------------------------------------------------------
 <p align="center">
 
-![Python](https://img.shields.io/badge/Python-3.14-blue)
-![Streamlit](https://img.shields.io/badge/Streamlit-Latest-red)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange)
-![License](https://img.shields.io/badge/License-MIT-green)
+
 
 </p>
-## ✨ Features
 
-### 📂 Data Processing
+🚀 About
 
--   Upload CSV datasets
--   Automatic problem type detection (Classification / Regression)
--   Missing value handling
--   One-Hot Encoding
--   Train/Test split
+DataSMARTY is an AutoML platform that automates the complete machinelearning workflow. Upload a CSV dataset, select the target column, andthe application preprocesses the data, trains multiple models, comparestheir performance, evaluates the results, and allows predictions on newdatasets.
 
-### 🤖 AutoML
+✨ Features
 
--   Multiple ML models
--   Automatic best model selection
--   Hyperparameter tuning
--   Cross Validation
+📂 Upload CSV datasets
 
-### 📊 Evaluation
+🤖 Automatic Classification / Regression detection
 
-**Classification** - Accuracy - Precision - Recall - F1 Score -
-Confusion Matrix - Classification Report - ROC Curve
+🧹 Data preprocessing
 
-**Regression** - R² Score - MAE - RMSE - Actual vs Predicted Plot -
-Residual Plot
+⚙️ Hyperparameter tuning
 
-### ⭐ Explainability
+🔁 Cross Validation
 
--   Feature Importance
+🏆 Model comparison
 
-### 📄 Export
+📊 Performance evaluation
 
--   Generate PDF report
--   Download trained model (.pkl)
--   Predict on new datasets
+⭐ Feature importance
 
-------------------------------------------------------------------------
+📄 PDF report generation
 
-# 🛠️ Tech Stack
+💾 Download trained model
 
--   Python
--   Streamlit
--   Pandas
--   NumPy
--   Scikit-learn
--   Plotly
--   Joblib
--   ReportLab
+🛠️ Tech Stack
 
-------------------------------------------------------------------------
+Python
 
-# 📁 Project Structure
+Streamlit
 
-``` text
-DataSMARTY/
-│
-├── Home.py
-├── README.md
-├── requirements.txt
-├── .gitignore
-│
-├── pages/
-│   └── 1_AutoML.py
-│
-├── utils/
-│   ├── automl.py
-│   ├── report.py
-│   └── __init__.py
-│
-├── assets/
-│   ├── banner.png
-│   └── screenshots/
-│
-├── datasets/
-├── models/
-├── reports/
-└── .streamlit/
-```
+Pandas
 
-------------------------------------------------------------------------
+NumPy
 
-# 🚀 Installation
+Scikit-learn
 
-``` bash
+Plotly
+
+Joblib
+
+ReportLab
+
+🚀 Installation
+
+Clone Repository
+
 git clone https://github.com/aman-jakhar01/DataSMARTY.git
+
+Open Project
+
 cd DataSMARTY
+
+Install Dependencies
+
 pip install -r requirements.txt
+
+Run
+
 streamlit run app.py
-```
 
-------------------------------------------------------------------------
+📸 Screenshots
 
-# 📸 Screenshots
-
-## 🏠 Home Page
-
-The landing page of DataSMARTY that introduces the platform and its capabilities.
+🏠 Home Page
 
 <p align="center">
-  <img src="assets/screenshots/home.png" alt="Home Page" width="900">
+
+<img src="assets/screenshots/home.png" width="900">{=html}
+
 </p>
 
----
-
-## 🤖 AutoML Dashboard
-
-Upload a dataset, select the target column, configure the workflow, and train multiple machine learning models.
+📂 Dataset Upload
 
 <p align="center">
-  <img src="assets/screenshots/automl.png" alt="AutoML Dashboard" width="900">
+
+<img src="assets/screenshots/upload.png" width="900">{=html}
+
 </p>
 
----
-
-## 🏆 Model Leaderboard
-
-Compare the performance of all trained models and automatically identify the best-performing model.
+🏆 Model Leaderboard
 
 <p align="center">
-  <img src="assets/screenshots/leaderboard.png" alt="Model Leaderboard" width="900">
+
+<img src="assets/screenshots/leaderboard.png" width="900">{=html}
+
 </p>
 
----
-
-## 📊 Model Evaluation
-
-Visualizations such as the Confusion Matrix, ROC Curve, Residual Plot, or Actual vs Predicted help evaluate model performance.
+📊 Performance Comparison
 
 <p align="center">
-  <img src="assets/screenshots/evaluation.png" alt="Model Evaluation" width="900">
+
+<img src="assets/screenshots/performance.png" width="900">{=html}
+
 </p>
 
----
-
-## ⭐ Feature Importance
-
-Understand which features contribute the most to the model's predictions.
+📊 Confusion Matrix
 
 <p align="center">
-  <img src="assets/screenshots/feature_importance.png" alt="Feature Importance" width="900">
+
+<img src="assets/screenshots/confusion_matrix.png" width="900">{=html}
+
 </p>
 
----
+📉 ROC Curve
 
+<p align="center">
 
-------------------------------------------------------------------------
+<img src="assets/screenshots/roc_curve.png" width="900">{=html}
 
-# 🔄 Workflow
+</p>
 
-``` text
+⭐ Feature Importance
+
+<p align="center">
+
+<img src="assets/screenshots/feature_importance.png" width="900">{=html}
+
+</p>
+
+🔄 Workflow
+
 Upload Dataset
       │
       ▼
@@ -196,32 +165,45 @@ Cross Validation
 Model Evaluation
       │
       ▼
-Prediction
+Generate Predictions
       │
       ▼
 Download Model & PDF Report
-```
 
-------------------------------------------------------------------------
+📁 Project Structure
 
-# 🚀 Future Improvements
+DataSMARTY/
+├── assets/
+│   ├── banner.png
+│   └── screenshots/
+├── pages/
+├── utils/
+├── models/
+├── reports/
+├── Home.py
+├── app.py
+├── README.md
+├── requirements.txt
+└── .gitignore
 
--   More ML algorithms
--   Time-series forecasting
--   Deep learning models
--   Additional explainability methods
--   Cloud deployment
+🚀 Future Improvements
 
-------------------------------------------------------------------------
+More ML algorithms
 
-# 👨‍💻 Author
+Deep Learning support
 
-**Aman Jakhar**
+Time Series forecasting
+
+Explainable AI
+
+Cloud deployment
+
+👨‍💻 Author
+
+Aman Jakhar
 
 Data Science • Machine Learning • AI
 
-------------------------------------------------------------------------
+⭐ Support
 
-## ⭐ Support
-
-If you found this project useful, consider giving it a ⭐ on GitHub.
+If you like this project, consider giving it a ⭐ on GitHub.
